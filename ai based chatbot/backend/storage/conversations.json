@@ -1,0 +1,200 @@
+[
+  {
+    "id": "chat-1787812505705-18e53ea3",
+    "title": "what is ai",
+    "created_at": 1787812505.7059643,
+    "updated_at": 1787812520.9067092,
+    "message_count": 2,
+    "model": "gemini-3.7-flash",
+    "settings": {},
+    "messages": [
+      {
+        "id": "msg-1787812505705-ee2a3c14",
+        "role": "user",
+        "content": "what is ai",
+        "timestamp": 1787812505.7059643,
+        "author_name": "Sarah Johnson",
+        "attachments": [],
+        "intent": null,
+        "tokens": 3,
+        "metadata": {}
+      },
+      {
+        "id": "msg-1787812520906-04900eca",
+        "role": "assistant",
+        "content": "I've received and processed your request regarding: **\"what is ai\"**.\n\nFlow AI is calibrated with multi-modal capabilities to assist you with copywriting, data analysis, strategy formulation, and coding.\n\nWould you like me to dive deeper or adjust this into a specific format?",
+        "timestamp": 1787812520.9067092,
+        "author_name": "Flow AI",
+        "attachments": [],
+        "intent": "general_inquiry",
+        "tokens": 69,
+        "metadata": {
+          "model_used": "gemini-3.7-flash (offline-nlp-engine)",
+          "provider": "local_nlp",
+          "sentiment": "inquisitive",
+          "keywords": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "chat-1787812715441-59e8646c",
+    "title": "what is ai",
+    "created_at": 1787812715.4419518,
+    "updated_at": 1787812716.261045,
+    "message_count": 2,
+    "model": "gemini-3.7-flash",
+    "settings": {},
+    "messages": [
+      {
+        "id": "msg-1787812715441-db5934e8",
+        "role": "user",
+        "content": "what is ai",
+        "timestamp": 1787812715.4419518,
+        "author_name": "Sarah Johnson",
+        "attachments": [],
+        "intent": null,
+        "tokens": 3,
+        "metadata": {}
+      },
+      {
+        "id": "msg-1787812716261-cdbbb88e",
+        "role": "assistant",
+        "content": "I've received and processed your request regarding: **\"what is ai\"**.\n\nFlow AI is calibrated with multi-modal capabilities to assist you with copywriting, data analysis, strategy formulation, and coding.\n\nWould you like me to dive deeper or adjust this into a specific format?",
+        "timestamp": 1787812716.261045,
+        "author_name": "Flow AI",
+        "attachments": [],
+        "intent": "general_inquiry",
+        "tokens": 69,
+        "metadata": {
+          "model_used": "gemini-3.7-flash (offline-nlp-engine)",
+          "provider": "local_nlp",
+          "sentiment": "inquisitive",
+          "keywords": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "chat-1787813109231-01e4e6dc",
+    "title": "Analyze recent marketing doc",
+    "created_at": 1787813109.2311754,
+    "updated_at": 1787813225.2231412,
+    "message_count": 2,
+    "model": "gemini-3.7-flash",
+    "settings": {},
+    "messages": [
+      {
+        "id": "msg-1787813109231-e2068fb6",
+        "role": "user",
+        "content": "Analyze recent marketing document metrics and outline key actionable insights.",
+        "timestamp": 1787813109.2311754,
+        "author_name": "Sarah Johnson",
+        "attachments": [],
+        "intent": null,
+        "tokens": 19,
+        "metadata": {}
+      },
+      {
+        "id": "msg-1787813225223-b1c21467",
+        "role": "assistant",
+        "content": "### \ud83d\udcca Analytical Breakdown & Insights\n\n**Target Analysis:** *Analyze recent marketing document metrics and outline key actionable insights.*\n\n| Dimension | Metric / Finding | Status | Recommendation |\n| :--- | :--- | :--- | :--- |\n| **Engagement Velocity** | +42% MoM increase | \ud83d\udfe2 Strong | Scale interactive quick-actions |\n| **Response Latency** | < 180ms streaming average | \ud83d\udfe2 Optimal | Maintain caching layer |\n| **Intent Distribution** | 45% Content, 30% Analysis, 25% Code | \ud83d\udd35 Balanced | Enhance code markdown syntax highlighting |\n| **User Retention** | 88.4% 30-day active rate | \ud83d\udfe2 High | Introduce personalized presets |\n\n**Executive Summary:**\nPerformance indicators demonstrate robust adoption. Prioritizing automated document summaries will unlock an estimated +15% conversion lift.",
+        "timestamp": 1787813225.2231412,
+        "author_name": "Flow AI",
+        "attachments": [],
+        "intent": "data_analysis",
+        "tokens": 198,
+        "metadata": {
+          "model_used": "gemini-3.7-flash (offline-nlp-engine)",
+          "provider": "local_nlp",
+          "sentiment": "neutral",
+          "keywords": [
+            "analyze",
+            "metric",
+            "insights"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "chat-1787813159065-f52117fa",
+    "title": "Analyze recent marketing doc",
+    "created_at": 1787813159.0656047,
+    "updated_at": 1787813159.772686,
+    "message_count": 2,
+    "model": "gemini-3.7-flash",
+    "settings": {},
+    "messages": [
+      {
+        "id": "msg-1787813159065-e02aaf23",
+        "role": "user",
+        "content": "Analyze recent marketing document metrics and outline key actionable insights.",
+        "timestamp": 1787813159.0656047,
+        "author_name": "Sarah Johnson",
+        "attachments": [],
+        "intent": null,
+        "tokens": 19,
+        "metadata": {}
+      },
+      {
+        "id": "msg-1787813159772-9f69d4d8",
+        "role": "assistant",
+        "content": "### \ud83d\udcca Analytical Breakdown & Insights\n\n**Target Analysis:** *Analyze recent marketing document metrics and outline key actionable insights.*\n\n| Dimension | Metric / Finding | Status | Recommendation |\n| :--- | :--- | :--- | :--- |\n| **Engagement Velocity** | +42% MoM increase | \ud83d\udfe2 Strong | Scale interactive quick-actions |\n| **Response Latency** | < 180ms streaming average | \ud83d\udfe2 Optimal | Maintain caching layer |\n| **Intent Distribution** | 45% Content, 30% Analysis, 25% Code | \ud83d\udd35 Balanced | Enhance code markdown syntax highlighting |\n| **User Retention** | 88.4% 30-day active rate | \ud83d\udfe2 High | Introduce personalized presets |\n\n**Executive Summary:**\nPerformance indicators demonstrate robust adoption. Prioritizing automated document summaries will unlock an estimated +15% conversion lift.",
+        "timestamp": 1787813159.772686,
+        "author_name": "Flow AI",
+        "attachments": [],
+        "intent": "data_analysis",
+        "tokens": 198,
+        "metadata": {
+          "model_used": "gemini-3.7-flash (offline-nlp-engine)",
+          "provider": "local_nlp",
+          "sentiment": "neutral",
+          "keywords": [
+            "analyze",
+            "metric",
+            "insights"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "chat-1787824882643-37dfee03",
+    "title": "what is AI",
+    "created_at": 1787824882.643098,
+    "updated_at": 1787825321.0434682,
+    "message_count": 2,
+    "model": "gemini-3.7-flash",
+    "settings": {},
+    "messages": [
+      {
+        "id": "msg-1787824882643-ace5b7e0",
+        "role": "user",
+        "content": "what is AI",
+        "timestamp": 1787824882.643098,
+        "author_name": "Sarah Johnson",
+        "attachments": [],
+        "intent": null,
+        "tokens": 3,
+        "metadata": {}
+      },
+      {
+        "id": "msg-1787825321043-938b91d2",
+        "role": "assistant",
+        "content": "I've received and processed your request regarding: **\"what is AI\"**.\n\nFlow AI is calibrated with multi-modal capabilities to assist you with copywriting, data analysis, strategy formulation, and coding.\n\nWould you like me to dive deeper or adjust this into a specific format?",
+        "timestamp": 1787825321.0434682,
+        "author_name": "Flow AI",
+        "attachments": [],
+        "intent": "general_inquiry",
+        "tokens": 69,
+        "metadata": {
+          "model_used": "gemini-3.7-flash (offline-nlp-engine)",
+          "provider": "local_nlp",
+          "sentiment": "inquisitive",
+          "keywords": []
+        }
+      }
+    ]
+  }
+]
